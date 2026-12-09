@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /_admin/
+Disallow: /_inclusions/
+Disallow: /_private/
+Disallow: /_source-docs/
+Disallow: /logos/
+Disallow: /admin/
+Disallow: /inclusions/
+Disallow: /images/
+Disallow: /logos/
+Disallow: /forms/
+

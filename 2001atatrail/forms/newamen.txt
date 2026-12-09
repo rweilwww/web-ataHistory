@@ -1,0 +1,37 @@
+To: weilr@acm.org,atamail@atatrail.org,highland538@aol.com,mary.shaw@cs.cmu.edu 
+From: [submitter_e_mail]
+Subject: Service/Amentities page update request
+
+
+We thank you for the following amenities update.  Our
+internal database will be updated.  We tend to transfer
+the internal information to the web on a random basis
+(whenever we get enough information to make it worth
+while) so it may take a few months to appear on the web.
+
+Roy and Mary
+
+
+Service missing from the information page:       [Service missing from the information page]
+Correction or addition to contact information:   [Correction or addition to contact information]
+Business is still there, services are different: [Business is still there, but services are different]
+Service closed or no longer available:           [Service closed or no longer available]
+Other:  [Other]
+
+Business Name: [Name of business]
+               [address1]
+               [city], [state] [zip]
+
+Telephone :      [Telephone]
+Business e-mail: [Business e_mail]
+
+Types of service: [services]
+
+Submitter:        [submitter]
+Submitter e-mail: [submitter_e_mail]
+
+Comments:
+
+[Comments]
+
+

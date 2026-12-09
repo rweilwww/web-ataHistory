@@ -1,0 +1,7 @@
+<meta name="description"
+content="Maps and text describing a trail system that will connect Pittsburgh PA with Washington DC on former railroad grades">
+<meta name="keywords"
+content="bicycles, cycles, bikes, bicycling, biking, hike, hiking, walk, walking, books, rails, railtrails, rail-trails, rollerblades,rollerblading, trails, walks, walking, hikes, hiking, jogging, Pittsburgh, Cumberland, Pennsylvania, western Pennsylvania, Maryland, western Maryland, family recreation ">
+<meta name="AUTHOR" content="Mary Shaw">
+<meta name="ARTIST" content="Bill Metzger">
+<meta name="BYTE MECHANIC" content= "Roy Weil">

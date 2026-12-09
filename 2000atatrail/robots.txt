@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /inclusions/
+Disallow: /images/
+Disallow: /logos/
+Disallow: /news/
+Disallow: /forms/

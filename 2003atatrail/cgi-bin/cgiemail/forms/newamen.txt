@@ -1,0 +1,11 @@
+<HEAD><TITLE>Error</TITLE></HEAD>
+<BODY><H1>Error</H1>No email was sent due to an error.<P><BLOCKQUOTE><STRONG><SAMP>
+200 No variable substitutions in template
+</SAMP></STRONG><P>
+<PRE>
+/u/web/atatra/forms/newamen.txt
+</PRE>
+</BLOCKQUOTE>
+<P><EM>cgiemail 
+1.6
+</EM></BODY>

@@ -1,0 +1,8 @@
+
+RewriteEngine on
+
+RewriteOptions inherit
+RewriteCond %{HTTP_HOST} ^2001\.atahistory\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.2001\.atahistory\.com$
+RewriteRule ^(.*)$ "https\:\/\/2001\.atahistory\.org\/$1" [R=301,L]
+

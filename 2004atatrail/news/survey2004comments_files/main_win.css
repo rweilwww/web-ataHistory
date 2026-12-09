@@ -1,0 +1,143 @@
+<STYLE>
+
+.Dummy
+{
+}
+
+.TextTiny
+{
+    FONT-SIZE: 10px;
+    COLOR: black;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+
+.TextSmall
+{
+    FONT-SIZE: 11px;
+    COLOR: black;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+
+.TextMedium
+{
+    FONT-SIZE: 13px;
+    COLOR: black;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+
+.LinkMedium
+{
+    FONT-SIZE: 13px;
+    COLOR: #333366;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+.LinkMedium:hover
+{
+    FONT-SIZE: 13px;
+    COLOR: #ff6600;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+.LinkSmall
+{
+    FONT-SIZE: 11px;
+    COLOR: #333366;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+.LinkSmall:hover
+{
+    FONT-SIZE: 11px;
+    COLOR: #ff6600;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+.LinkGreySmall
+{
+    FONT-SIZE: 10px;
+    COLOR: #333333;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+.LinkGreySmall:hover
+{
+    FONT-SIZE: 10px;
+    COLOR: #ff6600;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+.LinkTiny
+{
+    FONT-SIZE: 10px;
+    COLOR: #333366;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+.LinkTiny:hover
+{
+    FONT-SIZE: 10px;
+    COLOR: #ff6600;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+
+.TextLarge
+{
+    FONT-SIZE: 18px;
+    COLOR: black;
+    FONT-FAMILY: Verdana, Arial, sans-serif;
+}
+
+.ListBox
+{
+    border: #999999 2px solid;
+    margin:0px;
+    padding:2px;
+    font-family: Verdana, Arial, sans-serif;
+    background-color: #ffffff;
+    font-size:12px;
+   width:400px;
+
+}
+.InputBoxSmall
+{
+    border: #999999 2px solid;
+    margin:0px;
+    padding:1px;
+    font-family: Verdana, Arial, sans-serif;
+    background-color:#ffffff;
+    height:18px;
+    font-size:10px;
+
+}
+.InputBox
+{
+    border: #999999 2px solid;
+    margin:0px;
+    padding:2px;
+    font-family: Verdana, Arial, sans-serif;
+    background-color:#ffffff;
+    height:22px;
+    font-size:12px;
+
+}
+.InputBoxFront
+{
+    border: #333333 2px solid;
+    margin:0px;
+    padding:2px;
+    font-family: Verdana, Arial, sans-serif;
+    background-color: #ffffff;
+    height:22px;
+    font-size:12px;
+
+}
+
+.SelectBox
+{
+    font-family: Verdana, Arial, sans-serif;
+    font-size:9pt;
+    background-color:#ffffff;
+}
+
+.SelectBoxSmall
+{
+    font-family: Verdana, Arial, sans-serif;
+    font-size:8pt;
+    background-color:#ffffff;
+}
+
+</STYLE>
